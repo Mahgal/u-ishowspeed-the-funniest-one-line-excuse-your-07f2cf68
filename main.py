@@ -7,6 +7,15 @@ Drafting notes (this session):
   wind sail, two snapped ribs, left dripping like a forgotten flag.
 - Revision: "retired" over "ran away" — the umbrella has dignity.
   Second pass: "forgotten flag" kept; it is the quotable image.
+- Alternatives weighed and dropped: borrowed-forever by a cousin
+  (no rain in it), fear of wind alone (one detail, thin), and
+  puddle envy (cute, but the umbrella stops sounding wronged).
+  The brief lists taxi, broken ribs and wind as the concrete
+  details it rewards, so the winner stacks all three in causal
+  order: used as a sail, ribs snapped, abandoned dripping.
+- Voice check: first person throughout, excuse framed as a
+  resignation rather than a disappearance, which is the twist.
+- Length check: well under the 280 gate, one sentence, quotable.
 """
 import hashlib, os, sys
 LINE = ("I didn't vanish; I retired to a taxi's back seat after you "
